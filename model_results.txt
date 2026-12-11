@@ -1,0 +1,67 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              share_pct   R-squared:                       0.414
+Model:                            OLS   Adj. R-squared:                  0.410
+Method:                 Least Squares   F-statistic:                     118.8
+Date:                Fri, 11 Dec 2026   Prob (F-statistic):           5.13e-20
+Time:                        07:49:34   Log-Likelihood:                -361.85
+No. Observations:                 131   AIC:                             727.7
+Df Residuals:                     129   BIC:                             733.4
+Df Model:                           1                                         
+Covariance Type:                  HC3                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept     80.7740      4.644     17.395      0.000      71.673      89.875
+ratio_pct     -0.7336      0.067    -10.902      0.000      -0.866      -0.602
+==============================================================================
+Omnibus:                        2.930   Durbin-Watson:                   0.124
+Prob(Omnibus):                  0.231   Jarque-Bera (JB):                2.414
+Skew:                           0.212   Prob(JB):                        0.299
+Kurtosis:                       2.487   Cond. No.                     1.09e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 1.09e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              share_pct   R-squared:                       0.474
+Model:                            OLS   Adj. R-squared:                  0.415
+Method:                 Least Squares   F-statistic:                     4.172
+Date:                Fri, 11 Dec 2026   Prob (F-statistic):           1.14e-05
+Time:                        07:49:34   Log-Likelihood:                -354.83
+No. Observations:                 131   AIC:                             737.7
+Df Residuals:                     117   BIC:                             777.9
+Df Model:                          13                                         
+Covariance Type:                  HAC                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                85.5738     13.309      6.430      0.000      59.489     111.659
+C(month_number)[T.2]      0.6919      0.680      1.018      0.309      -0.640       2.024
+C(month_number)[T.3]      0.7922      0.958      0.827      0.408      -1.085       2.669
+C(month_number)[T.4]      0.1602      1.189      0.135      0.893      -2.170       2.491
+C(month_number)[T.5]     -0.8023      1.474     -0.544      0.586      -3.691       2.086
+C(month_number)[T.6]     -2.0567      1.506     -1.366      0.172      -5.008       0.895
+C(month_number)[T.7]     -2.3504      1.475     -1.594      0.111      -5.241       0.540
+C(month_number)[T.8]     -1.9187      1.400     -1.370      0.171      -4.663       0.825
+C(month_number)[T.9]     -1.2684      1.379     -0.920      0.358      -3.971       1.434
+C(month_number)[T.10]     0.5053      1.052      0.480      0.631      -1.556       2.567
+C(month_number)[T.11]     0.8747      0.868      1.007      0.314      -0.827       2.577
+C(month_number)[T.12]     0.5581      0.722      0.773      0.440      -0.857       1.973
+ratio_pct                -0.8098      0.185     -4.388      0.000      -1.172      -0.448
+trend                     0.0132      0.017      0.752      0.452      -0.021       0.047
+==============================================================================
+Omnibus:                        5.618   Durbin-Watson:                   0.111
+Prob(Omnibus):                  0.060   Jarque-Bera (JB):                3.477
+Skew:                           0.214   Prob(JB):                        0.176
+Kurtosis:                       2.326   Cond. No.                     1.81e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 12 lags and without small sample correction
+[2] The condition number is large, 1.81e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

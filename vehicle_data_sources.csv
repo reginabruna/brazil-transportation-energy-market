@@ -1,0 +1,122 @@
+year,variable,value,source_file,pdf_page,status,note
+2015,total_light,2480532.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2015,gasoline,136150.0,carta366.pdf,4.0,confirmed,
+2015,flex_fuel,2194020.0,carta366.pdf,4.0,confirmed,
+2015,diesel,149513.0,carta366.pdf,4.0,confirmed,
+2015,anfavea_electrified,846.0,carta366.pdf,4.0,confirmed,
+2015,abve_reported,846.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,Published historical total; technology breakdown incomplete.
+2015,bev,61.0,"Em ano de recordes, veículos plug-in avançam - ABVE.pdf",2.0,confirmed,
+2015,phev,,,,missing,Not consolidated for the matching scope; not zero.
+2015,hev,,,,missing,Not consolidated for the matching scope; not zero.
+2015,hev_flex,,,,missing,Not consolidated for the matching scope; not zero.
+2015,mhev,,,,missing,Not consolidated for the matching scope; not zero.
+2016,total_light,1988596.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2016,gasoline,80493.0,carta380.pdf,4.0,confirmed,
+2016,flex_fuel,1750750.0,carta380.pdf,4.0,confirmed,
+2016,diesel,156263.0,carta380.pdf,4.0,confirmed,
+2016,anfavea_electrified,1091.0,carta380.pdf,4.0,confirmed,
+2016,abve_reported,1091.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,Published historical total; technology breakdown incomplete.
+2016,bev,132.0,"Em ano de recordes, veículos plug-in avançam - ABVE.pdf",2.0,confirmed,
+2016,phev,,,,missing,Not consolidated for the matching scope; not zero.
+2016,hev,,,,missing,Not consolidated for the matching scope; not zero.
+2016,hev_flex,,,,missing,Not consolidated for the matching scope; not zero.
+2016,mhev,,,,missing,Not consolidated for the matching scope; not zero.
+2017,total_light,2175985.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2017,gasoline,68900.0,carta380.pdf,4.0,confirmed,
+2017,flex_fuel,1927224.0,carta380.pdf,4.0,confirmed,
+2017,diesel,176567.0,carta380.pdf,4.0,confirmed,
+2017,anfavea_electrified,3296.0,carta380.pdf,4.0,confirmed,
+2017,abve_reported,3296.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,Published historical total; technology breakdown incomplete.
+2017,bev,137.0,"Em ano de recordes, veículos plug-in avançam - ABVE.pdf",2.0,confirmed,
+2017,phev,,,,missing,Not consolidated for the matching scope; not zero.
+2017,hev,,,,missing,Not consolidated for the matching scope; not zero.
+2017,hev_flex,,,,missing,Not consolidated for the matching scope; not zero.
+2017,mhev,,,,missing,Not consolidated for the matching scope; not zero.
+2018,total_light,2475338.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2018,gasoline,,,,missing,Not consolidated for the matching scope; not zero.
+2018,flex_fuel,,,,missing,Not consolidated for the matching scope; not zero.
+2018,diesel,,,,missing,Not consolidated for the matching scope; not zero.
+2018,anfavea_electrified,,,,missing,Not consolidated for the matching scope; not zero.
+2018,abve_reported,3970.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,Published historical total; technology breakdown incomplete.
+2018,bev,176.0,"Em ano de recordes, veículos plug-in avançam - ABVE.pdf",2.0,confirmed,
+2018,phev,,,,missing,Not consolidated for the matching scope; not zero.
+2018,hev,,,,missing,Not consolidated for the matching scope; not zero.
+2018,hev_flex,,,,missing,Not consolidated for the matching scope; not zero.
+2018,mhev,,,,missing,Not consolidated for the matching scope; not zero.
+2019,total_light,2665583.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2019,gasoline,,,,missing,Not consolidated for the matching scope; not zero.
+2019,flex_fuel,,,,missing,Not consolidated for the matching scope; not zero.
+2019,diesel,,,,missing,Not consolidated for the matching scope; not zero.
+2019,anfavea_electrified,,,,missing,Not consolidated for the matching scope; not zero.
+2019,abve_reported,11858.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,Published historical total; technology breakdown incomplete.
+2019,bev,538.0,"Em ano de recordes, veículos plug-in avançam - ABVE.pdf",2.0,confirmed,
+2019,phev,,,,missing,Not consolidated for the matching scope; not zero.
+2019,hev,,,,missing,Not consolidated for the matching scope; not zero.
+2019,hev_flex,,,,missing,Not consolidated for the matching scope; not zero.
+2019,mhev,,,,missing,Not consolidated for the matching scope; not zero.
+2020,total_light,1954810.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2020,gasoline,,,,missing,Not consolidated for the matching scope; not zero.
+2020,flex_fuel,,,,missing,Not consolidated for the matching scope; not zero.
+2020,diesel,,,,missing,Not consolidated for the matching scope; not zero.
+2020,anfavea_electrified,,,,missing,Not consolidated for the matching scope; not zero.
+2020,abve_reported,19745.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,Published historical total; technology breakdown incomplete.
+2020,bev,801.0,"Em ano de recordes, veículos plug-in avançam - ABVE.pdf",2.0,confirmed,
+2020,phev,,,,missing,Not consolidated for the matching scope; not zero.
+2020,hev,,,,missing,Not consolidated for the matching scope; not zero.
+2020,hev_flex,,,,missing,Not consolidated for the matching scope; not zero.
+2020,mhev,,,,missing,Not consolidated for the matching scope; not zero.
+2021,total_light,1977100.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2021,gasoline,,,,missing,Not consolidated for the matching scope; not zero.
+2021,flex_fuel,,,,missing,Not consolidated for the matching scope; not zero.
+2021,diesel,,,,missing,Not consolidated for the matching scope; not zero.
+2021,anfavea_electrified,,,,missing,Not consolidated for the matching scope; not zero.
+2021,abve_reported,34990.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,Published historical total; technology breakdown incomplete.
+2021,bev,2851.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,
+2021,phev,11461.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,Earlier publication reports 8595; later series retained.
+2021,hev,,,,missing,Not consolidated for the matching scope; not zero.
+2021,hev_flex,,,,missing,Not consolidated for the matching scope; not zero.
+2021,mhev,,,,missing,Not consolidated for the matching scope; not zero.
+2022,total_light,1960450.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2022,gasoline,,,,missing,Not consolidated for the matching scope; not zero.
+2022,flex_fuel,,,,missing,Not consolidated for the matching scope; not zero.
+2022,diesel,,,,missing,Not consolidated for the matching scope; not zero.
+2022,anfavea_electrified,,,,missing,Not consolidated for the matching scope; not zero.
+2022,abve_reported,49244.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,"Published historical total; includes MHEV in 2022–2024, excludes MHEV in 2025."
+2022,bev,8457.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,2022 publication reports 8458; later table reports 8457. Later series retained.
+2022,phev,11503.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,Earlier publication reports 10348; later series retained.
+2022,hev,1999.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2022,hev_flex,21046.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2022,mhev,6239.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2023,total_light,2180294.0,anfavea_2026-12-10.pdf,2.0,confirmed,
+2023,gasoline,,,,missing,Not consolidated for the matching scope; not zero.
+2023,flex_fuel,,,,missing,Not consolidated for the matching scope; not zero.
+2023,diesel,,,,missing,Not consolidated for the matching scope; not zero.
+2023,anfavea_electrified,,,,missing,Not consolidated for the matching scope; not zero.
+2023,abve_reported,93927.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,"Published historical total; includes MHEV in 2022–2024, excludes MHEV in 2025."
+2023,bev,19310.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,
+2023,phev,33049.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,
+2023,hev,8140.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2023,hev_flex,22243.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2023,mhev,11185.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2024,total_light,2487621.0,anfavea_2026-12-10.pdf,3.0,confirmed,
+2024,gasoline,102389.0,carta467.pdf,6.0,confirmed,
+2024,flex_fuel,1967353.0,carta467.pdf,6.0,confirmed,
+2024,diesel,240458.0,carta467.pdf,6.0,confirmed,
+2024,anfavea_electrified,177336.0,carta467.pdf,6.0,confirmed,"Sum of electric, hybrid and plug-in hybrid categories."
+2024,abve_reported,177358.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,"Published historical total; includes MHEV in 2022–2024, excludes MHEV in 2025."
+2024,bev,61615.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,
+2024,phev,64009.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,
+2024,hev,15271.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2024,hev_flex,20278.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2024,mhev,16185.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2025,total_light,2552201.0,anfavea_2026-12-10.pdf,3.0,confirmed,
+2025,gasoline,114251.0,carta486.pdf,6.0,confirmed,
+2025,flex_fuel,1897593.0,carta486.pdf,6.0,confirmed,
+2025,diesel,254909.0,carta486.pdf,6.0,confirmed,
+2025,anfavea_electrified,285436.0,carta486.pdf,6.0,confirmed,"Sum of 80381, 109819 and 95236. Separate ethanol-only category (12) is not included in the original category sum."
+2025,abve_reported,223912.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",5.0,confirmed,"Published historical total; includes MHEV in 2022–2024, excludes MHEV in 2025."
+2025,bev,80178.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,
+2025,phev,101364.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",6.0,confirmed,
+2025,hev,21047.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2025,hev_flex,21323.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,
+2025,mhev,61340.0,"Eletrificados crescem dez vezes mais do que o conjunto do mercado, e vendas chegam a 224 mil veículos em 2025 - ABVE.pdf",4.0,confirmed,Sum of 16881 (48V) and 44459 (12V).
